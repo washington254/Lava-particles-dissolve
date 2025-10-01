@@ -1,4 +1,4 @@
-import {  world } from "../main";
+import { world } from "../main";
 
 
 import { particleMesh } from "../main";
@@ -9,9 +9,8 @@ import { torusKnotGeo, sphereGeo, torusGeo, boxGeo, teapotGeo } from './geometri
 
 
 
-export function handleMeshChange(geo: any) {
-
-
+export function handleMeshChange(_geo: any) {
+    // Function kept for compatibility but not used in current implementation
     world.scene.remove(particleMesh);
     world.scene.add(particleMesh);
 }
